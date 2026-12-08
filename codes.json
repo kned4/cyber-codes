@@ -1,0 +1,8 @@
+[
+  {"id": "cls_1", "subject": "أكواد الكلاسات الدراسية", "title": "كلاس الحقوق", "code": "abc1234", "file": "", "v": 1},
+  {"id": "cls_2", "subject": "أكواد الكلاسات الدراسية", "title": "كلاس أساسيات البرمجة", "code": "def5678", "file": "", "v": 1},
+  {"id": "cls_3", "subject": "أكواد الكلاسات الدراسية", "title": "كلاس الرياضيات", "code": "ghi9012", "file": "", "v": 1},
+  {"id": "cls_4", "subject": "أكواد الكلاسات الدراسية", "title": "كلاس نظم المعلومات", "code": "jkl3456", "file": "", "v": 1},
+  {"id": "cls_5", "subject": "أكواد الكلاسات الدراسية", "title": "كلاس اللغة العربية", "code": "mno7890", "file": "", "v": 1},
+  {"id": "code1_1", "subject": "أساسيات البرمجة C++", "title": "المختبر 1: طباعة البيانات والمتغيرات", "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"مرحباً بكم في قسم الأمن السيبراني\" << endl;\n    int x = 10;\n    cout << \"قيمة x = \" << x << endl;\n    return 0;\n}", "file": "cpp_lab1.cpp", "v": 1}
+]
